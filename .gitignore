@@ -1,0 +1,26 @@
+# Lazy.nvim plugin directory (will be auto-installed)
+lazy/
+
+# Neovim runtime files
+*.spl
+*.sug
+.netrwhist
+
+# Backup files
+*.swp
+*.bak
+*~
+*.tmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Local configuration (if you add any)
+local.lua
+local_config.lua
+.local/
+
+# Session files
+*.shada
+Session.vim

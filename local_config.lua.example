@@ -1,0 +1,16 @@
+-- Example local configuration file for machine-specific settings
+-- Copy this to local_config.lua and adjust paths for your system
+-- local_config.lua is git-ignored so it won't be committed
+
+return {
+  -- C++ compiler path for clangd --query-driver
+  -- This should match your actual compiler location
+  -- Examples:
+  -- cpp_compiler = "/usr/bin/g++*",  -- System GCC
+  -- cpp_compiler = "/usr/bin/clang++*",  -- System Clang
+  -- cpp_compiler = "/opt/homebrew/bin/clang++*",  -- macOS Homebrew
+  -- cpp_compiler = "/home/user/tools/gcc-12/bin/g++*",  -- Custom GCC
+
+  -- For this machine (tanksmall):
+  cpp_compiler = "/tanksmall/MICKG2/mickg/miniconda3/envs/cpp_gcc15_clang19/bin/clang++*",
+}
