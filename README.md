@@ -194,6 +194,33 @@ Install a [Nerd Font](https://www.nerdfonts.com/) and configure your terminal to
 2. Check LSP log: `:LspLog`
 3. Ensure language tools are installed (node, python, etc.)
 
+### Python language servers (basedpyright) not installing
+
+If you get "basedpyright-langserver is not executable" errors:
+
+1. **Check pip configuration** - Bad pip config can break installation:
+   ```bash
+   # Check for problematic pip settings
+   pip config list
+
+   # Temporarily bypass pip config for installation
+   PIP_CONFIG_FILE=/dev/null nvim -c "MasonInstall basedpyright" -c "q"
+
+   # Or fix pip config permanently
+   mv ~/.pip/pip.conf ~/.pip/pip.conf.backup
+   ```
+
+2. **Ensure Node.js is installed** (basedpyright needs it):
+   ```bash
+   sudo apt install nodejs npm
+   ```
+
+3. **Force reinstall**:
+   ```vim
+   :MasonUninstall basedpyright
+   :MasonInstall basedpyright
+   ```
+
 ### C++ LSP not working
 
 Make sure to update the clangd `--query-driver` path in `init.lua` to match your system's compiler location.
